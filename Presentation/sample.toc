@@ -1,0 +1,13 @@
+\babel@toc {spanish}{}\relax 
+\beamer@sectionintoc {1}{Introducción: La Nueva Frontera de la Optimización}{2}{0}{1}
+\beamer@sectionintoc {2}{Terminología de los Problemas de Optimización}{8}{0}{2}
+\beamer@subsectionintoc {2}{1}{Problema de Optimización: Maximización de Producción}{16}{0}{2}
+\beamer@subsectionintoc {2}{2}{Modelo de Cantidad Económica de Pedido (EOQ) con Descuentos por Cantidad.}{20}{0}{2}
+\beamer@sectionintoc {3}{El nuevo rol del Ingeniero Industrial}{25}{0}{3}
+\beamer@sectionintoc {4}{Introducción a la Computación Evolutiva}{27}{0}{4}
+\beamer@sectionintoc {5}{Principios en la biología}{33}{0}{5}
+\beamer@sectionintoc {6}{Pioneros y Paradigmas Computacionales}{36}{0}{6}
+\beamer@subsectionintoc {6}{1}{Ejemplo de Aplicación: Optimización de Función}{41}{0}{6}
+\beamer@sectionintoc {7}{Algoritmos Genéticos (AG)}{45}{0}{7}
+\beamer@subsectionintoc {7}{1}{El Algoritmo Genético Canónico}{47}{0}{7}
+\beamer@subsectionintoc {7}{2}{Aplicación del Algoritmo Genético}{57}{0}{7}

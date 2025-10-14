@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  7 OCT 2025 14:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.3.8)  14 OCT 2025 14:18
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -928,7 +928,7 @@ LaTeX Info: Redefining \% on input line 1.
 [17
 
 ]
-<optimizacion_clasica_con_objetivo.png, id=285, 715.9548pt x 431.6928pt>
+<optimizacion_clasica_con_objetivo.png, id=287, 715.9548pt x 431.6928pt>
 File: optimizacion_clasica_con_objetivo.png Graphic file (type png)
 <use optimizacion_clasica_con_objetivo.png>
 Package pdftex.def Info: optimizacion_clasica_con_objetivo.png  used on input line 228.
@@ -942,7 +942,7 @@ Overfull \vbox (19.01071pt too high) detected at line 228
 [18
 
  </Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/optimizacion_clasica_con_objetivo.png (PNG copy)>]
-<cresta.png, id=291, 1077.02374pt x 692.5875pt>
+<cresta.png, id=293, 1077.02374pt x 692.5875pt>
 File: cresta.png Graphic file (type png)
 <use cresta.png>
 Package pdftex.def Info: cresta.png  used on input line 237.
@@ -964,7 +964,7 @@ Overfull \vbox (10.28917pt too high) detected at line 237
 [21
 
 ]
-<eoq_falla_clasica.png, id=335, 715.9548pt x 431.6928pt>
+<eoq_falla_clasica.png, id=337, 715.9548pt x 431.6928pt>
 File: eoq_falla_clasica.png Graphic file (type png)
 <use eoq_falla_clasica.png>
 Package pdftex.def Info: eoq_falla_clasica.png  used on input line 266.
@@ -1020,12 +1020,12 @@ LaTeX Info: Redefining \% on input line 1.
 [30
 
 ]
-<darwin.jpg, id=536, 66.2475pt x 76.3653pt>
+<darwin.jpg, id=538, 66.2475pt x 76.3653pt>
 File: darwin.jpg Graphic file (type jpg)
 <use darwin.jpg>
 Package pdftex.def Info: darwin.jpg  used on input line 401.
 (pdftex.def)             Requested size: 114.54533pt x 132.04953pt.
-<mendel.jpg, id=537, 963.6pt x 1307.88625pt>
+<mendel.jpg, id=539, 963.6pt x 1307.88625pt>
 File: mendel.jpg Graphic file (type jpg)
 <use mendel.jpg>
 Package pdftex.def Info: mendel.jpg  used on input line 401.
@@ -1046,7 +1046,7 @@ LaTeX Info: Redefining \% on input line 1.
 [33
 
 ]
-<crossover_simple.jpg, id=577, 171.40141pt x 122.79504pt>
+<crossover_simple.jpg, id=579, 171.40141pt x 122.79504pt>
 File: crossover_simple.jpg Graphic file (type jpg)
 <use crossover_simple.jpg>
 Package pdftex.def Info: crossover_simple.jpg  used on input line 423.
@@ -1056,7 +1056,7 @@ Package pdftex.def Info: crossover_simple.jpg  used on input line 423.
 [34
 
  </Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/crossover_simple.jpg>]
-<Crossover-and-mutation.png, id=584, 713.66624pt x 300.12125pt>
+<Crossover-and-mutation.png, id=586, 713.66624pt x 300.12125pt>
 File: Crossover-and-mutation.png Graphic file (type png)
 <use Crossover-and-mutation.png>
 Package pdftex.def Info: Crossover-and-mutation.png  used on input line 432.
@@ -1082,7 +1082,7 @@ LaTeX Info: Redefining \% on input line 1.
 [37
 
 ]
-<Fogel.jpg, id=634, 216.81pt x 289.08pt>
+<Fogel.jpg, id=636, 216.81pt x 289.08pt>
 File: Fogel.jpg Graphic file (type jpg)
 <use Fogel.jpg>
 Package pdftex.def Info: Fogel.jpg  used on input line 461.
@@ -1092,7 +1092,7 @@ Package pdftex.def Info: Fogel.jpg  used on input line 461.
 [38
 
  </Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/Fogel.jpg>]
-<rechenberg.jpeg, id=653, 180.675pt x 173.6889pt>
+<rechenberg.jpeg, id=655, 180.675pt x 173.6889pt>
 File: rechenberg.jpeg Graphic file (type jpg)
 <use rechenberg.jpeg>
 Package pdftex.def Info: rechenberg.jpeg  used on input line 476.
@@ -1102,7 +1102,7 @@ Package pdftex.def Info: rechenberg.jpeg  used on input line 476.
 [39
 
  </Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/rechenberg.jpeg>]
-<John_Henry_Holland.jpg, id=671, 220.825pt x 206.7725pt>
+<John_Henry_Holland.jpg, id=673, 220.825pt x 206.7725pt>
 File: John_Henry_Holland.jpg Graphic file (type jpg)
 <use John_Henry_Holland.jpg>
 Package pdftex.def Info: John_Henry_Holland.jpg  used on input line 491.
@@ -1206,7 +1206,7 @@ Overfull \vbox (6.00635pt too high) detected at line 611
 [56
 
 ]
-<rastrigin_3d.png, id=984, 715.9548pt x 431.6928pt>
+<rastrigin_3d.png, id=986, 715.9548pt x 431.6928pt>
 File: rastrigin_3d.png Graphic file (type png)
 <use rastrigin_3d.png>
 Package pdftex.def Info: rastrigin_3d.png  used on input line 618.
@@ -1216,7 +1216,7 @@ Package pdftex.def Info: rastrigin_3d.png  used on input line 618.
 [57
 
  </Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/rastrigin_3d.png (PNG copy)>]
-<rastrigin_falla_gradiente.png, id=990, 715.9548pt x 431.6928pt>
+<rastrigin_falla_gradiente.png, id=992, 715.9548pt x 431.6928pt>
 File: rastrigin_falla_gradiente.png Graphic file (type png)
 <use rastrigin_falla_gradiente.png>
 Package pdftex.def Info: rastrigin_falla_gradiente.png  used on input line 636.
@@ -1226,7 +1226,7 @@ Overfull \hbox (39.49765pt too wide) in paragraph at lines 636--636
  [] 
  []
 
-<rastrigin_exito_ga.png, id=991, 715.9548pt x 431.6928pt>
+<rastrigin_exito_ga.png, id=993, 715.9548pt x 431.6928pt>
 File: rastrigin_exito_ga.png Graphic file (type png)
 <use rastrigin_exito_ga.png>
 Package pdftex.def Info: rastrigin_exito_ga.png  used on input line 636.
@@ -1263,21 +1263,21 @@ L3 programming layer <2025-01-18>
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `sample.out' has not changed.
-(rerunfilecheck)             Checksum: 33406014E31AE820D1A2EC0E39007514;3285.
+(rerunfilecheck)             Checksum: 34DDF5EA942486898A64ABD463C372C5;3435.
  ) 
 Here is how much of TeX's memory you used:
- 26776 strings out of 473190
- 517232 string characters out of 5715801
- 1091535 words of memory out of 5000000
- 49349 multiletter control sequences out of 15000+600000
+ 26800 strings out of 473190
+ 518047 string characters out of 5715801
+ 1092535 words of memory out of 5000000
+ 49373 multiletter control sequences out of 15000+600000
  572690 words of font info for 85 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 128i,16n,123p,666b,842s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 128i,16n,123p,666b,858s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmss10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmss12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmss17.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmss8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmss9.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmssbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmssi8.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfss1095.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfsx1095.pfb>
-Output written on "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.pdf" (58 pages, 3507300 bytes).
+Output written on "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.pdf" (58 pages, 3507808 bytes).
 PDF statistics:
- 1087 PDF objects out of 1200 (max. 8388607)
- 705 compressed objects within 8 object streams
+ 1089 PDF objects out of 1200 (max. 8388607)
+ 706 compressed objects within 8 object streams
  131 named destinations out of 1000 (max. 500000)
- 1800 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1806 words of extra memory for PDF output out of 10000 (max. 10000000)
 

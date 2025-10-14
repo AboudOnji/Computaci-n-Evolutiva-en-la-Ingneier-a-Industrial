@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1759868989.47405 "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.tex" "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.pdf" "sample" 1759868991.81819 0
+["pdflatex"] 1760473109.28509 "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.tex" "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.pdf" "sample" 1760473111.7812 0
   "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/Crossover-and-mutation.png" 1759890360 16859 1345177528d48c7a70c2eb3dfb1aa74e ""
   "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/Fogel.jpg" 1759890360 44518 632c9b6290b10bebbccbcb286c5e6451 ""
   "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/John_Henry_Holland.jpg" 1759890360 10564 636a0396ec069a14eae3e97e087cdf5b ""
@@ -17,11 +17,11 @@
   "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/rastrigin_exito_ga.png" 1759890360 787459 0718d473069b2d7483db4b1073bddef0 ""
   "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/rastrigin_falla_gradiente.png" 1759890362 777894 e6185d449065dda1af65d679c9ad02b1 ""
   "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/rechenberg.jpeg" 1759890360 53376 b9b8cc1094874ed5c5ee779708ff7b42 ""
-  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.aux" 1759868991.73495 11045 7578676e3f1485efbb3e93f2599706ff "pdflatex"
-  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.nav" 1759868991.73675 6928 c17c2f6a641e8a89a19ce62afd6dee6e "pdflatex"
-  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.out" 1759868991.73654 3285 33406014e31ae820d1a2ec0e39007514 "pdflatex"
-  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.tex" 1759890360 27938 606735a6d4845347a45310906e694160 ""
-  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.toc" 1759868991.7369 1013 d2267b82a5c754a03992fdeab716fc27 "pdflatex"
+  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.aux" 1760473111.65297 11129 6a3a32b86e934ef0a275203d9d2f820e "pdflatex"
+  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.nav" 1760473111.65482 6984 d9c3127337f6dae69297e57a45db1e58 "pdflatex"
+  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.out" 1760473111.65463 3435 34ddf5ea942486898a64abd463c372c5 "pdflatex"
+  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.tex" 1760473109.09783 27980 4093dab2adcefeb6134f475953807e35 ""
+  "/Users/aboudonji/Library/CloudStorage/GoogleDrive-aboudonji@gmail.com/Mi unidad/DOCTORADO/Computación Evolutiva en la Ingneiería Industrial/Presentation/sample.toc" 1760473111.65489 1041 44bcbc30ba23b12eea388202cfc838ca "pdflatex"
   "/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2025/texmf-dist/fonts/tfm/jknappen/ec/tcss1095.tfm" 1136768653 1536 f0fa079cdc83a6ffeda21e42352cf1ea ""
@@ -249,7 +249,7 @@
   "/usr/local/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty" 1727642399 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "/usr/local/texlive/2025/texmf-dist/tex/latex/xurl/xurl.sty" 1641763214 4675 e4b8c405820368c2dfb03526e16d725a ""
   "/usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf" 1739380943 42148 61becc7c670cd061bb319c643c27fdd4 ""
-  "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1745428561 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
+  "/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1759950611 5467155 19efa205003f9ecad95fbbaa6ff24da1 ""
   "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1741450574 3345740 46b66fdb0378f7bf5921b5eabf1762b8 ""
   "/usr/local/texlive/2025/texmf.cnf" 1741450484 577 418a7058ec8e006d8704f60ecd22c938 ""
   (generated)
